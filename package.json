@@ -1,6 +1,6 @@
 {
   "name": "dsh-chat-editor-plus",
-  "version": "0.2.27",
+  "version": "0.2.28",
   "description": "Rewrite or delete what the model remembers: the text, reasoning blocks or tool results of any message the model reads, plus one-click clearing of a whole turn, while the message keeps its place and seq on the session surface. Reversible — disable the plugin and the original conversation is back. Branch from any turn. Desktop build of dsh-chat-editor.",
   "type": "module",
   "main": "lib/index.js",
